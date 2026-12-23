@@ -1,0 +1,155 @@
+[
+  {
+    "Focus": {
+      "Headset": [
+        {
+          "date": "23/01/2026",
+          "brand": "FSA"
+        }
+      ],
+      "BottomBracket": [
+        {
+          "date": "01/01/2026",
+          "brand": "Hambini"
+        }
+      ],
+      "Chainset": [
+        {
+          "date": "23/01/2026",
+          "brand": "Shimano Ultegra"
+        }
+      ],
+      "Chain": [
+        {
+          "date": "22/12/2026",
+          "brand": "SRAM"
+        }
+      ],
+      "Cables": [
+        {
+          "date": "23/01/2026",
+          "brand": "Unknown"
+        },
+        {
+          "date": "23/01/2026",
+          "brand": "Shimano"
+        }
+      ],
+      "Hambini BB Bearings": [
+        {
+          "date": "23/01/2026",
+          "brand": "NTN"
+        }
+      ],
+      "D12 Battery": [
+        {
+          "date": "23/09/2026",
+          "brand": "Shimano"
+        }
+      ]
+    },
+    "Wilier": {
+      "Headset": [],
+      "BottomBracket": [
+        {
+          "date": "23/04/2024",
+          "brand": "Hambini"
+        },
+        {
+          "date": "23/04/2026",
+          "brand": "Hambini"
+        }
+      ],
+      "Chainset": [],
+      "Chain": [],
+      "Cables": [
+        {
+          "date": "23/01/2026",
+          "brand": "Shimano"
+        }
+      ],
+      "Hambini BB Bearings": [
+        {
+          "date": "23/04/2026",
+          "brand": "NTN"
+        }
+      ],
+      "D12 Battery": []
+    },
+    "Thorne": {
+      "Headset": [],
+      "BottomBracket": [
+        {
+          "date": "02/01/2026",
+          "brand": "Shimano"
+        }
+      ],
+      "Chainset": [],
+      "Chain": [],
+      "Cables": [],
+      "Hambini BB Bearings": [],
+      "D12 Battery": []
+    }
+  },
+  {
+    "Hunt 30mm": [
+      {
+        "date": "23/01/2026",
+        "brand": "SRAM 34/11"
+      }
+    ],
+    "Walker 33mm": [
+      {
+        "date": "23/01/2026",
+        "brand": "SRAM 34/11"
+      }
+    ],
+    "Mavic Touring": [
+      {
+        "date": "23/01/2026",
+        "brand": "SRAM 34/11"
+      }
+    ],
+    "Walker 60mm": [
+      {
+        "date": "23/01/2026",
+        "brand": "SRAM 34/11"
+      }
+    ]
+  },
+  {
+    "thresholds": {
+      "Chain": 180,
+      "Cassette": 365,
+      "Cables": 365,
+      "BottomBracket": 540,
+      "Headset": 730,
+      "Chainset": 730
+    },
+    "default_threshold": 365,
+    "due_soon_pct": 80,
+    "colours": {
+      "bikes": {
+        "Focus": "#2F80ED",
+        "Wilier": "#EB5757",
+        "Thorne": "#27AE60"
+      },
+      "wheels": {
+        "Hunt 30mm": "#6D4C41",
+        "Walker 33mm": "#AD1457",
+        "Mavic Touring": "#00838F",
+        "Walker 60mm": "#7CB342"
+      },
+      "components": {
+        "BottomBracket": "#30638E",
+        "Cables": "#00798C",
+        "Cassette": "#EDAE49",
+        "Chain": "#D1495B",
+        "Chainset": "#2A9D8F",
+        "Headset": "#6A4C93",
+        "Hambini BB Bearings": "#8D99AE",
+        "D12 Battery": "#BC6C25"
+      }
+    }
+  }
+]
